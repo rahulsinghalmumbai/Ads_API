@@ -13,7 +13,8 @@ namespace Adds_API.Services.Data
             _connectionString = configuration.GetConnectionString("DefaultConnection")
                  ?? "your-default-fallback-connection-string";
         }
-
+        //Ads Data
+              
         public async Task<ResponseEntity> AddAdsData(AdsEntity adsEntity)
         {
             ResponseEntity response = new ResponseEntity();
